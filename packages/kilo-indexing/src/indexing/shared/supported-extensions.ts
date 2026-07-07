@@ -59,5 +59,5 @@ export const fallbackExtensions = [
  * @returns true if the extension should use fallback chunking
  */
 export function shouldUseFallbackChunking(extension: string): boolean {
-  return fallbackExtensions.includes(extension.toLowerCase()) || extension.toLowerCase().indexOf("rx_") != -1
+  return fallbackExtensions.includes(extension.toLowerCase()) || extension.toLowerCase().startsWith("rx_") || extension.toLowerCase().startsWith("rpt_")
 }
