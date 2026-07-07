@@ -123,7 +123,7 @@ export async function parseSourceCodeDefinitionsForFile(filePath: string): Promi
   }
 
   const ext = path.extname(filePath).toLowerCase()
-  if (!extensions.includes(ext) && ext.indexOf("rx_") == -1) {
+  if (!extensions.includes(ext) && !ext.startsWith("rx_") && !ext.startsWith("rpt_")) {
     return undefined
   }
 
